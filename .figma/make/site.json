@@ -1,1 +1,10 @@
-{}
+{
+  "description": "AI-driven symptom checker guides users through interactive questions to provide personalized triage recommendations and urgent care advice.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
